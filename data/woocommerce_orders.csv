@@ -1,0 +1,305 @@
+order_id,date,product,quantity,price,billing_city,status
+WC7001,18/07/2026,Wireless-Mouse,1,PKR 1800.00,Faisalabad,completed
+WC7002,15/08/2026,Power Bank 20000mAh,1,PKR 4900.00,Multan,completed
+WC7003,09/10/2026,Laptop-Stand,1,PKR 3200.00,Faisalabad,completed
+WC7004,04/09/2026,Mechanical Keyboard,1,PKR 7500.00,Faisalabad,completed
+WC7005,25/10/2026,WIRELESS MOUSE,1,PKR 1800.00,Pindi,completed
+WC7006,02/07/2026,Phone-Charger-25W,1,PKR 2100.00,Rawalpindi,completed
+WC7007,28/07/2026,Mechanical-Keyboard,4,PKR 7500.00,Rawalpindi,completed
+WC7008,02/10/2026,Webcam-1080p,2,PKR 6800.00,Faisalabad,completed
+WC7009,08/08/2026,  Laptop Stand ,1,PKR 3200.00,Islamabad,completed
+WC7010,12/07/2026,WEBCAM 1080P,2,PKR 6800.00,Islamabad,completed
+WC7011,29/09/2026,Power Bank 20000mAh,1,PKR 4900.00,Rawalpindi,completed
+WC7012,06/07/2026,POWER BANK 20000MAH,1,PKR 4900.00,Rawalpindi,completed
+WC7013,31/02/2026,power bank 20000mah,1,PKR 4900.00,Islamabad,completed
+WC7014,,  Power Bank 20000mAh ,1,PKR 4900.00,Multan,completed
+WC7015,16/07/2026,wireless mouse,4,PKR 1800.00,lahore,completed
+WC7016,13/09/2026,Phone-Charger-25W,1,PKR 2100.00,islamabad,completed
+WC7017,27/09/2026,Power Bank 20000mAh,1,PKR 4900.00,Faisalabad,completed
+WC7018,21/07/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Multan,completed
+WC7019,07/07/2026,USB-C HUB,1,PKR 4200.00,islamabad,completed
+WC7020,06/09/2026,bluetooth earbuds,1,PKR 5500.00,Multan,completed
+WC7021,15/09/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,ISB,completed
+WC7022,04/08/2026,  Bluetooth Earbuds ,1,PKR 5500.00,ISB,completed
+WC7023,18/07/2026,WIRELESS MOUSE,2,PKR 1800.00,Pindi,completed
+WC7024,14/07/2026,  USB-C Hub ,1,PKR 4200.00,KHI,completed
+WC7025,23/08/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Karachi,cancelled
+WC7026,14/08/2026,  Power Bank 20000mAh ,1,PKR 4900.00,Rawalpindi,cancelled
+WC7027,23/07/2026,  Phone Charger 25W ,2,PKR 2100.00,Lahore,completed
+WC7028,27/09/2026,USB-C HUB,1,PKR 4200.00,KHI,refunded
+WC7029,27/09/2026,webcam 1080p,1,PKR 6800.00,Rawalpindi,completed
+WC7030,26/07/2026,  Wireless Mouse ,2,PKR 1800.00,Faisalabad,completed
+WC7031,16/07/2026,POWER BANK 20000MAH,1,PKR 4900.00,Multan,completed
+WC7032,09/10/2026,Mechanical-Keyboard,2,PKR 7500.00,Faisalabad,cancelled
+WC7033,24/09/2026,USB-C-Hub,1,PKR 4200.00,Multan,cancelled
+WC7034,15/08/2026,phone charger 25w,1,PKR 2100.00,Multan,completed
+WC7035,13/07/2026,Mechanical-Keyboard,1,PKR 7500.00,karachi,refunded
+WC7036,24/10/2026,usb-c hub,1,PKR 4200.00,KHI,cancelled
+WC7037,16/08/2026,  Power Bank 20000mAh ,2,PKR 4900.00,LHR,completed
+WC7038,18/08/2026,Phone-Charger-25W,1,PKR 2100.00,Rawalpindi,completed
+WC7039,16/07/2026,Phone-Charger-25W,1,PKR 2100.00,Pindi,completed
+WC7040,10/09/2026,  Bluetooth Earbuds ,1,PKR 5500.00,Lahore,completed
+WC7041,15/09/2026,Power Bank 20000mAh,two,PKR 4900.00,Rawalpindi,completed
+WC7042,07/08/2026,webcam 1080p,3,PKR 6800.00,Rawalpindi,cancelled
+WC7043,23/07/2026,  Phone Charger 25W ,1,PKR 2100.00,Lahore ,completed
+WC7044,16/07/2026,mechanical keyboard,1,PKR 7500.00,Faisalabad,refunded
+WC7045,09/07/2026,  USB-C Hub ,1,PKR 4200.00,Faisalabad,completed
+WC7046,16/07/2026,Webcam-1080p,1,PKR 6800.00,Rawalpindi,completed
+WC7047,05/10/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Faisalabad,cancelled
+WC7048,04/09/2026,  Power Bank 20000mAh ,2,PKR 4900.00,Lahore ,completed
+WC7049,02/09/2026,  Power Bank 20000mAh ,3,PKR 4900.00,Lahore,completed
+WC7050,15/10/2026,WIRELESS MOUSE,2,PKR 1800.00,Karachi,completed
+WC7051,20/07/2026,Phone Charger 25W,2,PKR 2100.00,lahore,completed
+WC7052,10/10/2026,POWER BANK 20000MAH,1,PKR 4900.00,Rawalpindi,completed
+WC7053,08/09/2026,BLUETOOTH EARBUDS,3,PKR 5500.00,Faisalabad,completed
+WC7054,25/08/2026,wireless mouse,1,PKR 1800.00,Rawalpindi,completed
+WC7055,05/07/2026,Wireless-Mouse,2,PKR 1800.00,ISB,cancelled
+WC7056,01/09/2026,USB-C HUB,1,PKR 4200.00,Rawalpindi,completed
+WC7057,11/09/2026,  Mechanical Keyboard ,1,PKR 7500.00,Faisalabad,completed
+WC7058,10/09/2026,Power-Bank-20000mAh,1,PKR 4900.00,islamabad,completed
+WC7059,17/09/2026,Webcam 1080p,4,PKR 6800.00,Islamabad,completed
+WC7060,17/07/2026,Wireless-Mouse,2,PKR 1800.00,Faisalabad,completed
+WC7061,18/08/2026,phone charger 25w,1,PKR 2100.00,Islamabad,completed
+WC7062,23/09/2026,WIRELESS MOUSE,1,PKR 1800.00,ISB,completed
+WC7063,20/10/2026,  Mechanical Keyboard ,1,PKR 7500.00,Lahore ,completed
+WC7064,28/08/2026,  Wireless Mouse ,1,PKR 1800.00,Pindi,completed
+WC7065,14/09/2026,POWER BANK 20000MAH,1,PKR 4900.00,RWP,completed
+WC7066,12/10/2026,mechanical keyboard,2,PKR 7500.00,KHI,completed
+WC7067,22/07/2026,phone charger 25w,4,PKR 2100.00,Karachi,completed
+WC7068,16/10/2026,  Mechanical Keyboard ,1,PKR 7500.00,Islamabad,refunded
+WC7069,11/10/2026,Webcam 1080p,2,PKR 6800.00,Lahore ,completed
+WC7070,14/09/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Faisalabad,completed
+WC7071,14/08/2026,  Laptop Stand ,2,PKR 3200.00,Faisalabad,completed
+WC7072,23/09/2026,WEBCAM 1080P,1,PKR 6800.00,Islamabad,completed
+WC7073,24/09/2026,power bank 20000mah,1,PKR 4900.00,Multan,completed
+WC7074,12/09/2026,USB-C HUB,2,PKR 4200.00,Multan,cancelled
+WC7075,28/10/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Multan,completed
+WC7076,16/08/2026,Laptop Stand,1,PKR 3200.00,Multan,completed
+WC7077,17/10/2026,Bluetooth-Earbuds,1,PKR 5500.00,LHR,completed
+WC7078,04/08/2026,Webcam 1080p,1,PKR 6800.00,Multan,completed
+WC7079,31/07/2026,Webcam-1080p,1,PKR 6800.00,Karachi,completed
+WC7080,29/08/2026,BLUETOOTH EARBUDS,4,PKR 5500.00,RWP,completed
+WC7081,26/07/2026,wireless mouse,1,PKR 1800.00,islamabad,completed
+WC7082,23/09/2026,BLUETOOTH EARBUDS,3,PKR 5500.00,Multan,completed
+WC7083,08/07/2026,WIRELESS MOUSE,2,PKR 1800.00,Lahore,cancelled
+WC7084,23/10/2026,Webcam-1080p,2,PKR 6800.00,Lahore ,completed
+WC7085,31/07/2026,USB-C Hub,2,PKR 4200.00,Lahore,completed
+WC7086,02/09/2026,Bluetooth-Earbuds,1,PKR 5500.00,Islamabad,completed
+WC7087,12/10/2026,Webcam 1080p,1,PKR 6800.00,karachi,completed
+WC7088,05/08/2026,  Laptop Stand ,1,PKR 3200.00,Faisalabad,completed
+WC7089,28/09/2026,Phone Charger 25W,1,PKR 2100.00,Rawalpindi,completed
+WC7090,21/10/2026,Bluetooth Earbuds,1,PKR 5500.00,Islamabad,completed
+WC7091,21/09/2026,WIRELESS MOUSE,2,PKR 1800.00,Lahore,completed
+WC7092,02/08/2026,laptop stand,2,PKR 3200.00,Multan,completed
+WC7093,07/09/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,lahore,cancelled
+WC7094,27/10/2026,  Webcam 1080p ,1,PKR 6800.00,KHI,completed
+WC7095,26/10/2026,usb-c hub,1,PKR 4200.00,Multan,completed
+WC7096,05/08/2026,WIRELESS MOUSE,2,PKR 1800.00,Rawalpindi,completed
+WC7097,27/10/2026,Webcam 1080p,1,PKR 6800.00,lahore,completed
+WC7098,03/09/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Multan,completed
+WC7099,28/08/2026,PHONE CHARGER 25W,1,PKR 2100.00,Multan,completed
+WC7100,10/10/2026,Power Bank 20000mAh,1,PKR 4900.00,Multan,completed
+WC7101,15/07/2026,  Mechanical Keyboard ,1,PKR 7500.00,Multan,completed
+WC7102,10/10/2026,Webcam-1080p,1,PKR 6800.00,Multan,completed
+WC7103,26/09/2026,USB-C Hub,1,PKR 4200.00,Lahore,completed
+WC7104,20/08/2026,usb-c hub,3,PKR 4200.00,Karachi,completed
+WC7105,27/10/2026,WIRELESS MOUSE,1,PKR 1800.00,Rawalpindi,completed
+WC7106,07/07/2026,USB-C-Hub,1,PKR 4200.00,islamabad,completed
+WC7107,22/07/2026,Phone Charger 25W,2,PKR 2100.00,RWP,completed
+WC7108,14/10/2026,power bank 20000mah,1,PKR 4900.00,KHI,completed
+WC7109,06/08/2026,  Bluetooth Earbuds ,1,PKR 5500.00,Karachi,completed
+WC7110,02/10/2026,Bluetooth Earbuds,1,PKR 5500.00,karachi,completed
+WC7111,31/07/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Faisalabad,completed
+WC7112,11/07/2026,Power Bank 20000mAh,1,PKR 4900.00,Islamabad,refunded
+WC7113,26/09/2026,webcam 1080p,1,PKR 6800.00,Rawalpindi,completed
+WC7114,10/07/2026,bluetooth earbuds,1,PKR 5500.00,ISB,cancelled
+WC7115,25/10/2026,  Power Bank 20000mAh ,3,PKR 4900.00,Faisalabad,completed
+WC7116,01/07/2026,wireless mouse,2,PKR 1800.00,Islamabad,refunded
+WC7117,17/07/2026,  Phone Charger 25W ,1,PKR 2100.00,Karachi,completed
+WC7118,21/10/2026,Phone Charger 25W,1,PKR 2100.00,Multan,completed
+WC7119,03/08/2026,USB-C-Hub,1,PKR 4200.00,Karachi,completed
+WC7120,04/10/2026,Bluetooth-Earbuds,1,PKR 5500.00,ISB,completed
+WC7121,05/09/2026,Bluetooth-Earbuds,3,PKR 5500.00,islamabad,completed
+WC7122,06/10/2026,POWER BANK 20000MAH,3,PKR 4900.00,Multan,completed
+WC7123,07/07/2026,power bank 20000mah,1,PKR 4900.00,karachi,completed
+WC7124,21/07/2026,  Bluetooth Earbuds ,1,PKR 5500.00,RWP,completed
+WC7125,29/09/2026,Phone-Charger-25W,1,PKR 2100.00,Multan,completed
+WC7126,14/08/2026,Mechanical-Keyboard,3,PKR 7500.00,Karachi,completed
+WC7127,11/09/2026,Bluetooth-Earbuds,4,PKR 5500.00,Lahore,completed
+WC7128,23/08/2026,USB-C HUB,2,PKR 4200.00,Multan,completed
+WC7129,04/07/2026,Phone-Charger-25W,4,PKR 2100.00,Lahore,completed
+WC7130,16/10/2026,Mechanical Keyboard,1,PKR 7500.00,RWP,completed
+WC7131,28/08/2026,power bank 20000mah,2,PKR 4900.00,islamabad,refunded
+WC7132,11/08/2026,POWER BANK 20000MAH,3,PKR 4900.00,Multan,completed
+WC7133,04/10/2026,Wireless-Mouse,4,PKR 1800.00,RWP,completed
+WC7134,23/07/2026,bluetooth earbuds,3,PKR 5500.00,Lahore,completed
+WC7135,21/07/2026,LAPTOP STAND,1,PKR 3200.00,Multan,completed
+WC7136,16/07/2026,USB-C HUB,2,PKR 4200.00,Multan,completed
+WC7137,24/10/2026,  Bluetooth Earbuds ,2,PKR 5500.00,ISB,completed
+WC7138,27/08/2026,POWER BANK 20000MAH,1,PKR 4900.00,Faisalabad,completed
+WC7139,12/10/2026,Webcam-1080p,1,PKR 6800.00,Multan,completed
+WC7140,04/09/2026,  Wireless Mouse ,2,PKR 1800.00,Multan,completed
+WC7141,28/10/2026,usb-c hub,2,PKR 4200.00,Faisalabad,completed
+WC7142,25/08/2026,POWER BANK 20000MAH,2,PKR 4900.00,ISB,completed
+WC7143,26/09/2026,USB-C-Hub,1,PKR 4200.00,Rawalpindi,completed
+WC7144,09/09/2026,  Wireless Mouse ,1,PKR 1800.00,Lahore,completed
+WC7145,13/07/2026,webcam 1080p,2,PKR 6800.00,Islamabad,completed
+WC7146,07/10/2026,MECHANICAL KEYBOARD,2,PKR 7500.00,Rawalpindi,completed
+WC7147,16/10/2026,usb-c hub,1,PKR 4200.00,Multan,completed
+WC7148,05/10/2026,power bank 20000mah,2,PKR 4900.00,ISB,refunded
+WC7149,28/07/2026,USB-C HUB,2,PKR 4200.00,Faisalabad,completed
+WC7150,25/08/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Lahore,completed
+WC7151,28/08/2026,  Power Bank 20000mAh ,2,PKR 4900.00,Multan,completed
+WC7152,08/08/2026,Power-Bank-20000mAh,2,PKR 4900.00,Multan,completed
+WC7153,12/07/2026,bluetooth earbuds,1,PKR 5500.00,Lahore ,completed
+WC7154,18/10/2026,Laptop Stand,1,PKR 3200.00,karachi,completed
+WC7155,16/10/2026,Webcam 1080p,1,PKR 6800.00,Rawalpindi,completed
+WC7156,03/07/2026,Webcam 1080p,3,PKR 6800.00,Multan,completed
+WC7157,30/08/2026,POWER BANK 20000MAH,1,PKR 4900.00,Karachi,completed
+WC7158,07/07/2026,WEBCAM 1080P,1,PKR 6800.00,Multan,completed
+WC7159,17/10/2026,Webcam 1080p,1,PKR 6800.00,Multan,completed
+WC7160,05/07/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Faisalabad,completed
+WC7161,30/07/2026,Power-Bank-20000mAh,1,PKR 4900.00,Faisalabad,completed
+WC7162,04/08/2026,Mechanical-Keyboard,1,PKR 7500.00,Rawalpindi,completed
+WC7163,27/08/2026,PHONE CHARGER 25W,1,PKR 2100.00,Multan,completed
+WC7164,26/08/2026,PHONE CHARGER 25W,1,PKR 2100.00,Multan,completed
+WC7165,17/07/2026,Power-Bank-20000mAh,2,PKR 4900.00,Pindi,completed
+WC7166,10/10/2026,phone charger 25w,4,PKR 2100.00,KHI,completed
+WC7167,27/09/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Karachi,completed
+WC7168,13/07/2026,Power-Bank-20000mAh,1,PKR 4900.00,karachi,completed
+WC7169,15/08/2026,Wireless-Mouse,2,PKR 1800.00,Karachi,completed
+WC7170,12/10/2026,WIRELESS MOUSE,1,PKR 1800.00,Faisalabad,completed
+WC7171,01/09/2026,laptop stand,2,PKR 3200.00,Lahore,completed
+WC7172,23/10/2026,  Bluetooth Earbuds ,2,PKR 5500.00,Faisalabad,completed
+WC7173,29/09/2026,Mechanical Keyboard,3,PKR 7500.00,Rawalpindi,refunded
+WC7174,14/07/2026,mechanical keyboard,1,PKR 7500.00,Faisalabad,completed
+WC7175,20/10/2026,  Mechanical Keyboard ,1,PKR 7500.00,Multan,completed
+WC7176,06/10/2026,  Power Bank 20000mAh ,3,PKR 4900.00,karachi,completed
+WC7177,13/10/2026,  Phone Charger 25W ,2,PKR 2100.00,Rawalpindi,refunded
+WC7178,01/08/2026,  Wireless Mouse ,1,PKR 1800.00,Karachi,completed
+WC7179,30/09/2026,  Phone Charger 25W ,2,PKR 2100.00,karachi,completed
+WC7180,09/10/2026,  Webcam 1080p ,2,PKR 6800.00,Rawalpindi,cancelled
+WC7181,30/10/2026,power bank 20000mah,1,PKR 4900.00,Lahore,completed
+WC7182,11/07/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Karachi,completed
+WC7183,06/10/2026,WEBCAM 1080P,3,PKR 6800.00,karachi,cancelled
+WC7184,19/09/2026,wireless mouse,1,PKR 1800.00,Multan,completed
+WC7185,01/10/2026,  Bluetooth Earbuds ,1,PKR 5500.00,islamabad,cancelled
+WC7186,28/09/2026,USB-C Hub,2,PKR 4200.00,Faisalabad,completed
+WC7187,28/09/2026,power bank 20000mah,2,PKR 4900.00,Multan,completed
+WC7188,21/10/2026,LAPTOP STAND,1,PKR 3200.00,Islamabad,completed
+WC7189,05/09/2026,USB-C HUB,1,PKR 4200.00,Faisalabad,completed
+WC7190,05/10/2026,PHONE CHARGER 25W,1,PKR 2100.00,Faisalabad,completed
+WC7191,15/10/2026,LAPTOP STAND,1,PKR 3200.00,Faisalabad,completed
+WC7192,16/10/2026,Wireless Mouse,2,PKR 1800.00,islamabad,completed
+WC7193,27/08/2026,  Mechanical Keyboard ,2,PKR 7500.00,Rawalpindi,completed
+WC7194,12/10/2026,  Laptop Stand ,1,PKR 3200.00,Multan,completed
+WC7195,30/09/2026,  USB-C Hub ,2,PKR 4200.00,Lahore,completed
+WC7196,14/10/2026,laptop stand,1,PKR 3200.00,Multan,completed
+WC7197,11/07/2026,  Webcam 1080p ,1,PKR 6800.00,Karachi,completed
+WC7198,10/07/2026,Power-Bank-20000mAh,1,PKR 4900.00,Faisalabad,completed
+WC7199,20/10/2026,Webcam 1080p,1,PKR 6800.00,Rawalpindi,refunded
+WC7200,02/10/2026,Power Bank 20000mAh,1,PKR 4900.00,Faisalabad,completed
+WC7201,17/07/2026,Power Bank 20000mAh,1,,RWP,completed
+WC7202,29/10/2026,USB-C HUB,4,PKR 4200.00,Faisalabad,completed
+WC7203,16/07/2026,  Mechanical Keyboard ,1,PKR 7500.00,Faisalabad,completed
+WC7204,09/08/2026,phone charger 25w,1,PKR 2100.00,Lahore,completed
+WC7205,09/10/2026,usb-c hub,3,PKR 4200.00,Islamabad,cancelled
+WC7206,24/07/2026,  Laptop Stand ,1,PKR 3200.00,Islamabad,completed
+WC7207,23/08/2026,wireless mouse,1,PKR 1800.00,Rawalpindi,cancelled
+WC7208,30/08/2026,  Webcam 1080p ,1,PKR 6800.00,Multan,completed
+WC7209,24/09/2026,  Power Bank 20000mAh ,3,PKR 4900.00,Islamabad,completed
+WC7210,19/08/2026,WEBCAM 1080P,1,PKR 6800.00,Faisalabad,completed
+WC7211,03/10/2026,  Power Bank 20000mAh ,1,PKR 4900.00,karachi,completed
+WC7212,10/09/2026,Bluetooth Earbuds,1,PKR 5500.00,Karachi,cancelled
+WC7213,31/10/2026,WIRELESS MOUSE,1,PKR 1800.00,LHR,completed
+WC7214,03/07/2026,USB-C HUB,1,PKR 4200.00,Multan,completed
+WC7215,11/07/2026,power bank 20000mah,1,PKR 4900.00,RWP,completed
+WC7216,13/08/2026,Wireless Mouse,1,PKR 1800.00,Faisalabad,completed
+WC7217,12/07/2026,Bluetooth Earbuds,1,PKR 5500.00,Islamabad,completed
+WC7218,07/10/2026,  Bluetooth Earbuds ,1,PKR 5500.00,RWP,completed
+WC7219,17/09/2026,Wireless-Mouse,1,PKR 1800.00,Lahore,completed
+WC7220,10/08/2026,  Mechanical Keyboard ,3,PKR 7500.00,islamabad,completed
+WC7221,07/07/2026,mechanical keyboard,2,PKR 7500.00,Faisalabad,completed
+WC7222,30/10/2026,webcam 1080p,1,PKR 6800.00,Rawalpindi,completed
+WC7223,31/08/2026,Mechanical-Keyboard,2,PKR 7500.00,Lahore,completed
+WC7224,01/08/2026,  Mechanical Keyboard ,1,PKR 7500.00,Rawalpindi,completed
+WC7225,09/10/2026,  Laptop Stand ,1,PKR 3200.00,Karachi,completed
+WC7226,25/10/2026,Webcam 1080p,1,PKR 6800.00,Pindi,refunded
+WC7227,22/09/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,RWP,completed
+WC7228,16/10/2026,  Bluetooth Earbuds ,2,PKR 5500.00,Karachi,completed
+WC7229,06/07/2026,Bluetooth Earbuds,1,PKR 5500.00,Lahore,completed
+WC7230,28/09/2026,  Webcam 1080p ,1,PKR 6800.00,Faisalabad,refunded
+WC7231,27/07/2026,Webcam 1080p,2,PKR 6800.00,islamabad,completed
+WC7232,04/08/2026,Power-Bank-20000mAh,4,PKR 4900.00,Islamabad,completed
+WC7233,03/07/2026,phone charger 25w,3,PKR 2100.00,Faisalabad,completed
+WC7234,25/09/2026,  Wireless Mouse ,1,PKR 1800.00,Multan,completed
+WC7235,07/09/2026,WEBCAM 1080P,3,PKR 6800.00,Multan,completed
+WC7236,23/10/2026,WIRELESS MOUSE,1,PKR 1800.00,RWP,completed
+WC7237,19/08/2026,PHONE CHARGER 25W,2,PKR 2100.00,Multan,refunded
+WC7238,29/08/2026,  Mechanical Keyboard ,1,PKR 7500.00,lahore,completed
+WC7239,06/10/2026,  Wireless Mouse ,3,PKR 1800.00,Islamabad,completed
+WC7240,12/10/2026,BLUETOOTH EARBUDS,4,PKR 5500.00,ISB,completed
+WC7241,24/10/2026,POWER BANK 20000MAH,1,PKR 4900.00,Multan,completed
+WC7242,11/09/2026,BLUETOOTH EARBUDS,1,PKR 5500.00,Multan,completed
+WC7243,09/07/2026,usb-c hub,1,PKR 4200.00,Islamabad,cancelled
+WC7244,21/10/2026,  Laptop Stand ,2,PKR 3200.00,Lahore,refunded
+WC7245,26/09/2026,Bluetooth-Earbuds,3,PKR 5500.00,Multan,completed
+WC7246,18/10/2026,Wireless Mouse,2,PKR 1800.00,Rawalpindi,completed
+WC7247,02/09/2026,POWER BANK 20000MAH,2,PKR 4900.00,Multan,completed
+WC7248,26/10/2026,Bluetooth Earbuds,1,PKR 5500.00,LHR,completed
+WC7249,11/07/2026,Phone Charger 25W,1,PKR 2100.00,Multan,completed
+WC7250,26/10/2026,mechanical keyboard,1,PKR 7500.00,ISB,completed
+WC7251,04/07/2026,Mechanical-Keyboard,2,PKR 7500.00,Faisalabad,completed
+WC7252,16/10/2026,PHONE CHARGER 25W,1,PKR 2100.00,Karachi,cancelled
+WC7253,14/10/2026,Wireless Mouse,2,PKR 1800.00,LHR,completed
+WC7254,06/10/2026,Power Bank 20000mAh,1,PKR 4900.00,Lahore,completed
+WC7255,26/10/2026,Wireless Mouse,1,PKR 1800.00,Multan,completed
+WC7256,08/07/2026,USB-C Hub,1,PKR 4200.00,Multan,completed
+WC7257,25/09/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Rawalpindi,completed
+WC7258,30/07/2026,Webcam 1080p,1,PKR 6800.00,Pindi,completed
+WC7259,13/08/2026,  Mechanical Keyboard ,1,PKR 7500.00,Faisalabad,completed
+WC7260,02/07/2026,  Mechanical Keyboard ,2,PKR 7500.00,Karachi,cancelled
+WC7261,20/09/2026,USB-C-Hub,1,PKR 4200.00,Multan,completed
+WC7262,01/08/2026,  USB-C Hub ,1,PKR 4200.00,karachi,completed
+WC7263,04/09/2026,webcam 1080p,1,PKR 6800.00,Faisalabad,completed
+WC7264,30/08/2026,USB-C HUB,1,PKR 4200.00,Islamabad,refunded
+WC7265,08/07/2026,  USB-C Hub ,2,PKR 4200.00,Faisalabad,completed
+WC7266,14/08/2026,  Webcam 1080p ,2,PKR 6800.00,Karachi,completed
+WC7267,25/07/2026,phone charger 25w,2,PKR 2100.00,Rawalpindi,completed
+WC7268,18/10/2026,Phone Charger 25W,1,PKR 2100.00,islamabad,completed
+WC7269,21/10/2026,POWER BANK 20000MAH,1,PKR 4900.00,lahore,completed
+WC7270,29/08/2026,Laptop-Stand,1,PKR 3200.00,ISB,completed
+WC7271,27/07/2026,webcam 1080p,2,PKR 6800.00,Lahore,completed
+WC7272,15/08/2026,  Mechanical Keyboard ,1,PKR 7500.00,Islamabad,completed
+WC7273,06/07/2026,PHONE CHARGER 25W,1,PKR 2100.00,karachi,completed
+WC7274,01/10/2026,Bluetooth Earbuds,2,PKR 5500.00,Karachi,completed
+WC7275,23/07/2026,Wireless Mouse,1,PKR 1800.00,Multan,completed
+WC7276,13/08/2026,mechanical keyboard,1,PKR 7500.00,Islamabad,completed
+WC7277,29/10/2026,USB-C HUB,2,PKR 4200.00,Lahore,completed
+WC7278,10/10/2026,  USB-C Hub ,1,PKR 4200.00,Multan,completed
+WC7279,20/09/2026,Webcam-1080p,1,PKR 6800.00,Faisalabad,completed
+WC7280,10/10/2026,Bluetooth Earbuds,1,PKR 5500.00,Multan,completed
+WC7281,17/10/2026,usb-c hub,2,PKR 4200.00,Rawalpindi,completed
+WC7282,22/07/2026,  Mechanical Keyboard ,3,PKR 7500.00,Faisalabad,completed
+WC7283,23/07/2026,Power Bank 20000mAh,1,PKR 4900.00,Multan,completed
+WC7284,30/08/2026,  Power Bank 20000mAh ,1,PKR 4900.00,Faisalabad,completed
+WC7285,29/07/2026,laptop stand,3,PKR 3200.00,Rawalpindi,completed
+WC7286,22/10/2026,WEBCAM 1080P,1,PKR 6800.00,Islamabad,completed
+WC7287,18/07/2026,Mechanical-Keyboard,1,PKR 7500.00,Islamabad,completed
+WC7288,29/08/2026,Wireless-Mouse,1,PKR 1800.00,Pindi,completed
+WC7289,10/08/2026,Power Bank 20000mAh,1,PKR 4900.00,Pindi,completed
+WC7290,15/08/2026,MECHANICAL KEYBOARD,2,PKR 7500.00,Faisalabad,completed
+WC7291,09/10/2026,  Mechanical Keyboard ,1,PKR 7500.00,Lahore,completed
+WC7292,08/09/2026,  Wireless Mouse ,1,PKR 1800.00,Islamabad,completed
+WC7293,25/07/2026,BLUETOOTH EARBUDS,2,PKR 5500.00,Multan,completed
+WC7294,02/07/2026,BLUETOOTH EARBUDS,2,PKR 5500.00,RWP,cancelled
+WC7295,30/08/2026,Wireless Mouse,1,PKR 1800.00,Karachi,completed
+WC7296,30/08/2026,Laptop Stand,1,PKR 3200.00,Faisalabad,completed
+WC7297,13/08/2026,POWER BANK 20000MAH,2,PKR 4900.00,Rawalpindi,completed
+WC7298,27/07/2026,webcam 1080p,3,PKR 6800.00,Lahore,completed
+WC7299,09/08/2026,usb-c hub,2,PKR 4200.00,islamabad,completed
+WC7300,24/08/2026,  Webcam 1080p ,2,PKR 6800.00,Faisalabad,completed
+WC7009,08/08/2026,  Laptop Stand ,1,PKR 3200.00,Islamabad,completed
+WC7100,10/10/2026,Power Bank 20000mAh,1,PKR 4900.00,Multan,completed
+WC7181,30/10/2026,power bank 20000mah,1,PKR 4900.00,Lahore,completed
+WC7182,11/07/2026,MECHANICAL KEYBOARD,1,PKR 7500.00,Karachi,completed

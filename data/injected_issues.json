@@ -1,0 +1,29 @@
+{
+  "shopify_orders.csv": {
+    "duplicate": 3,
+    "blank": 1,
+    "missing_qty": 1,
+    "bad_date": 1,
+    "bad_qty": 1,
+    "bad_price": 0,
+    "unknown_product": 0
+  },
+  "daraz_orders.xlsx": {
+    "duplicate": 2,
+    "blank": 2,
+    "missing_qty": 0,
+    "bad_date": 0,
+    "bad_qty": 1,
+    "bad_price": 1,
+    "unknown_product": 2
+  },
+  "woocommerce_orders.csv": {
+    "duplicate": 4,
+    "blank": 0,
+    "missing_qty": 0,
+    "bad_date": 2,
+    "bad_qty": 1,
+    "bad_price": 1,
+    "unknown_product": 0
+  }
+}
