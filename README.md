@@ -1,5 +1,7 @@
 # Multi-Store Sales Report Automation
 
+**🔴 Live demo: [multistore-sales-report.streamlit.app](https://multistore-sales-report.streamlit.app)**
+
 An online seller sells on **Shopify, Daraz and WooCommerce**, and every month they get three exports that look nothing alike. This Python script combines them into **one clean Excel report** with KPIs and charts. It also lists every row it could not trust, so no data disappears silently.
 
 ![Summary sheet](screenshots/summary.png)
@@ -75,6 +77,7 @@ pip install -r requirements.txt
 python generate_sample_data.py    # (re)create the messy sample files in data/
 python report.py --out Sales_Report.xlsx
 python check_report.py            # optional self-check
+streamlit run app.py              # dashboard at http://localhost:8501
 ```
 
 To use it with real data, put your own exports in a folder and run `python report.py --data path\to\folder`. If a column name differs, change it in `CHANNELS`, and the script will tell you exactly which expected column it could not find.
